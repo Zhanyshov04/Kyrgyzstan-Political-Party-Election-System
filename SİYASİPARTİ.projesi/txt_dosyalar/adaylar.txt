@@ -1,0 +1,42 @@
+Ata-Curt Partisi
+Asan Kalmat, 99123, Ata-Curt Partisi, 999, 1987-12-23, Talas
+Ahmet Savaşçı, 991234, Ata-Curt Partisi, 998, 1979-09-01, Oş
+Aydin Kaynar, 9912345, Ata-Curt Partisi, 997, 1985-02-09, Batken
+Burak Alper, 99321, Ata-Curt Partisi, 996, 1990-06-12, Talas
+Arlen Maksat, 994321, Ata-Curt Partisi, 995, 1987-02-11, Bişkek
+
+Ala-Too Partisi
+Yrys Düyşön, 88123, Ala-Too Partisi, 888, 1975-05-05, Talas
+Bakir Bakıt, 881234, Ala-Too Partisi, 887, 1985-04-18, Bişkek
+Abay Aslan, 8812345, Ala-Too Partisi, 886, 1991-01-08, Bişkek
+Aktan Zayır, 88321, Ala-Too Partisi, 885, 1978-02-02, Oş
+Adil Akın, 884321, Ala-Too Partisi, 884, 1974-09-09, Oş
+
+Ordo Partisi
+Radbek Rodlan, 66123, Ordo Partisi, 666, 1995-05-10, Batken
+Syimyk Suyuntbek, 661234, Ordo Partisi, 665, 1979-08-07, Bişkek
+Bahadır Alim, 6612345, Ordo Partisi, 664, 1973-05-01, Calal-Abad
+Adilet Usen, 66321, Ordo Partisi, 663, 1990-03-10, Calal-Abad
+Batu Can, 664321, Ordo Partisi, 662, 1988-11-04, Batken
+
+Gelecek Partisi 
+Argen Canış, 77123, Gelecek Partisi, 777, 1991-12-06, Talas
+Huseyin Tatlı, 771234, Gelecek Partisi, 776, 1984-06-01, Calal-Abad
+Kalıs Amantay, 7712345, Gelecek Partisi, 775, 1978-03-03, Talas
+Altay Zamir, 77321, Gelecek Partisi, 774, 1978-08-10, Bişkek
+Beken Tabış, 774321, Gelecek Partisi, 773, 1990-01-09, Talas
+
+Turan Partisi
+Aman Colbors, 55123, Turan Partisi, 555, 1881-12-03,Oş
+Deniz Ergun, 551234, Turan Partisi, 554, 1990-03-10, Bişkek
+Sultan Salim, 5512345, Turan Partisi, 553,  1981-11-07, Bişkek
+Erkin Göktürk, 55321, Turan Partisi, 552, 1979-01-09, Narın
+Buzu Han, 554321, Turan Partisi, 551, 1985-05-12, Narın
+
+Yeni-Güç Partisi
+Ernis Kartal, 44123, Yeni-Güç Partisi, 444, 1985-10-10, Narın
+Bürküt Kongar, 441234, Yeni-Güç Partisi, 443, 1990-07-01, Bişkek
+Munar Orhan, 4412345, Yeni-Güç Partisi, 442, 1982-12-04, Narın
+Caner Tolay, 44321, Yeni-Güç Partisi, 441, 1979-11-06, Oş
+Talas Bişkek, 444321,  Yeni-Güç Partisi, 440, 1989-09-09, Bişkek
+

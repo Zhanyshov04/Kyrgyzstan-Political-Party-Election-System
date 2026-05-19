@@ -1,0 +1,14 @@
+1212,Bişkek,Ata-Curt Partisi,Asan Kalmat
+2121,Çüy,Gelecek Partisi,Argen Canış
+1213,Narın,Ala-Too Partisi,Yrys Düyşön
+993579,Batken,Ordo Partisi,Batu Can
+87111,Talas,Ata-Curt partisi,Asan Kalmat
+323400,Talas,Ata-Curt Partisi,Asan Kalmat
+
+988789,Narın,Yeni-Güç partisi,Ernis Kartal
+677556,Bişkek,Ata-Curt Partisi,Arlen Maksat
+406327,Narın,ordo partisi,Adilet Usen
+1234567,Talas,Ata-Curt partisi,Asan Kalmat
+3289235,Çüy,Ordo Partisi,Radbek Rodlan
+42516,Bişkek,Gelecek Partisi,Huseyin Tatlı
+224210101,Talas,Ata-Curt Partisi,Asan Kalmat
